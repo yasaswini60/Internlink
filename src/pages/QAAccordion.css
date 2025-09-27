@@ -1,0 +1,76 @@
+/* Accordion container */
+.qa-accordion {
+  margin-bottom: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease-in-out;
+}
+
+/* Header (clickable part) */
+.qa-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px;
+  cursor: pointer;
+  user-select: none;
+  transition:  0.2s ease-in-out;
+}
+
+.qa-header:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+/* Question text */
+.qa-question {
+  font-weight: 500;
+  color: #e0e0e0;
+  font-size: 15px;
+  flex: 1;
+  padding-right: 10px;
+}
+
+.qa-number {
+  color: #a78bfa; /* purple */
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+/* Arrow */
+.qa-arrow {
+  color: #a78bfa;
+  font-size: 14px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.qa-arrow.open {
+  transform: rotate(180deg);
+}
+
+/* Answer body */
+.qa-body {
+  padding: 12px 14px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  animation: fadeIn 0.25s ease-in-out;
+}
+
+.qa-answer {
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

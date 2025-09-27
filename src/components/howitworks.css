@@ -1,0 +1,109 @@
+.how-it-works {
+  background: #f9fbff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.how-it-works h2 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #4b5563;
+  margin-bottom: 50px;
+  font-size: 16px;
+}
+h3,p{
+    color:  #4b5563;;
+}
+
+/* Steps */
+.steps {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+.step {
+  max-width: 280px;
+  text-align: center;
+}
+
+.icon-box {
+  width: 70px;
+  height: 70px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  margin: 0 auto 20px;
+  position: relative;
+}
+
+.step-number {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background: white;
+  border-radius: 50%;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 4px 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Colors */
+.icon-box.blue {
+  background: #e0e7ff;
+  color: #2563eb;
+}
+
+.icon-box.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.icon-box.yellow {
+  background: #fef9c3;
+  color: #eab308;
+}
+
+/* Progress bar */
+.progress-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.dot.blue {
+  background: #2563eb;
+}
+
+.dot.green {
+  background: #16a34a;
+}
+
+.dot.yellow {
+  background: #eab308;
+}
+
+.line {
+  flex: 1;
+  height: 2px;
+  background: #d1d5db;
+  max-width: 200px;
+}

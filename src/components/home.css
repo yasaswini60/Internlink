@@ -1,0 +1,173 @@
+/* General */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0d6efd;
+  color: white;
+}
+
+.landing-container {
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: white;
+  color: black;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.logo-icon {
+  background: #0d6efd;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  margin-right: 8px;
+}
+
+.search-bar input {
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  width: 250px;
+}
+.nav-link {
+  text-decoration: none; /* remove underline */
+  color: #333;           /* default color */
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #ff6600; /* hover color */
+}
+
+.nav-link.active {
+  color: #ff6600; /* active page color */
+  border-bottom: 2px solid #ff6600;
+}
+
+/* Remove default link styles */
+.nav-link {
+  text-decoration: none; /* removes underline */
+  color: #333;           /* set your desired color */
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  color: #ff6600; /* change color on hover */
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.sign-in {
+  background: #0d6efd;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  margin-top: 50px;
+  padding: 40px 20px;
+}
+
+.students-join {
+  background: rgba(255, 255, 255, 0.15);
+  display: inline-block;
+  padding: 6px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+.highlight {
+  color: #ffc107;
+}
+
+.sub-text {
+  max-width: 600px;
+  margin: 0 auto 30px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.search-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.search-btn {
+  background: #ffc107;
+  color: black;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-section input {
+  padding: 12px 20px;
+  border-radius: 25px;
+  border: none;
+  min-width: 200px;
+}
+
+/* Stats Section */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 30px;
+}
+
+.stats h3 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.stats p {
+  font-size: 14px;
+  opacity: 0.9;
+}
